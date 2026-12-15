@@ -10,7 +10,7 @@
 | Admin portal | [para-admin](https://github.com/ramen-nagi/para-admin) |
 | GTFS editor and bundle service | [para-gtfs-editor](https://github.com/ramen-nagi/para-gtfs-editor) |
 | Thesis manuscript | [CS_THESIS_PARA_MANUSCRIPT.pdf](CS_THESIS_PARA/CS_THESIS_PARA_MANUSCRIPT.pdf) |
-| Backend setup and demo walkthrough | [Reviewer guide](docs/REVIEWER_GUIDE.md) |
+
 
 ## Run the Flutter app
 
